@@ -1,0 +1,30 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "mailMessages&TryCatch_1",
+        "attachmentCount&TryCatch_1",
+        "emailCount&TryCatch_1",
+        "fileExtension&TryCatch_1",
+        "emailTo&TryCatch_1",
+        "currentTime&Sequence_3",
+        "attachmentname&Sequence_3",
+        "receivername&Sequence_3",
+        "dtlog&Sequence_3"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}
